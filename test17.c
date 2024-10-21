@@ -4,7 +4,7 @@ int main()
 {
 	int x = 3;
 	int y = 3;
-	switch (x % 2) 
+	switch (x % 2) //switch的括号中只能为整数
 	{
 	case 1:
 		switch (y)
