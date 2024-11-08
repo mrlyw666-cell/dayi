@@ -41,7 +41,7 @@ int main()
 	int input = 0;
 	srand((unsigned int)time(NULL));
 	//NULL为空指针 空指针不指向任何数据
-	//c语言中 time函数会返回时间戳 具体时间戳只是看博客csdn
+	//c语言中 time函数会返回时间戳 具体时间戳可以看csdn博客
 	//rand函数使用之前要使用一个strand函数来设置随机数的生成器
 	//strand函数在程序中调用一次就可以 不需要频繁调用
 	do
